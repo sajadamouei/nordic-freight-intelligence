@@ -28,6 +28,8 @@ Improve operational efficiency, data quality, cross-border shipment readiness, a
 
 Under development.
 
-## Disclaimer
+## Data and Integration
 
-This is an independent educational and portfolio project inspired by publicly documented logistics challenges. It is not affiliated with DSV and uses simulated operational data.
+The platform uses synthetic operational datasets, public reference
+data, and simulated enterprise integrations to support reproducible
+development, testing, and evaluation.
