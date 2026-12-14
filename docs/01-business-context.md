@@ -74,14 +74,14 @@ ground-truth scenarios, and reproducible experiments.
 
 ## 6. Project Boundaries
 
-This is an independent educational and portfolio project inspired
-by publicly documented logistics challenges.
+The platform focuses on Nordic road freight operations,
+cross-border shipment readiness, intelligent automation,
+and operational exception management.
 
-It does not represent DSV's internal systems or actual operational
-data. External business systems will be simulated.
+Synthetic operational datasets and simulated enterprise
+integrations provide a controlled environment for development
+and quantitative evaluation.
 
-The platform will support documentation readiness and human
-decision-making, not provide authoritative customs clearance
+The platform supports documentation readiness and operational
+decision-making rather than authoritative customs clearance
 or regulatory approval.
-
-Research sources reviewed: 14 December 2026.
