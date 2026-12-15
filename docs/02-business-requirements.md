@@ -19,7 +19,8 @@ automation and AI-assisted decision-making.
 ### 3.1. Booking Management
 
 - FR-001: Accept structured and unstructured booking requests.
-- FR-002: Normalize incoming shipment information.
+- FR-002: Normalize incoming shipment information, including 
+ whitespace, control characters, identifier casing, and formats.
 - FR-003: Detect incomplete, contradictory, and duplicate records.
 - FR-004: Maintain booking status and processing history.
 
