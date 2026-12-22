@@ -1,0 +1,15 @@
+<aiskillconfig uniquename="ais_FormFillFieldOptOut_nfi_document_nfi_extractedtext">
+  <aiskill>FormFillFieldOptOut</aiskill>
+  <attribute>
+    <entityid.logicalname>nfi_document</entityid.logicalname>
+    <logicalname>nfi_extractedtext</logicalname>
+  </attribute>
+  <description>nfi_document - Extracted Text Form fill opt out</description>
+  <entity>
+    <logicalname>nfi_document</logicalname>
+  </entity>
+  <iscustomizable>1</iscustomizable>
+  <scope>1</scope>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</aiskillconfig>

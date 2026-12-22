@@ -1,0 +1,15 @@
+<aiskillconfig uniquename="ais_FormFillFieldOptOut_nfi_booking_nfi_requestedweightkg">
+  <aiskill>FormFillFieldOptOut</aiskill>
+  <attribute>
+    <entityid.logicalname>nfi_booking</entityid.logicalname>
+    <logicalname>nfi_requestedweightkg</logicalname>
+  </attribute>
+  <description>nfi_booking - Requested Weight KG Form fill opt out</description>
+  <entity>
+    <logicalname>nfi_booking</logicalname>
+  </entity>
+  <iscustomizable>1</iscustomizable>
+  <scope>1</scope>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</aiskillconfig>

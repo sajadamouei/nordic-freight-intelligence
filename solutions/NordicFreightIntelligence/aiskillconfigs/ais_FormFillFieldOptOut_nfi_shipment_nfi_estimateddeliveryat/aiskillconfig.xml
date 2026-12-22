@@ -1,0 +1,15 @@
+<aiskillconfig uniquename="ais_FormFillFieldOptOut_nfi_shipment_nfi_estimateddeliveryat">
+  <aiskill>FormFillFieldOptOut</aiskill>
+  <attribute>
+    <entityid.logicalname>nfi_shipment</entityid.logicalname>
+    <logicalname>nfi_estimateddeliveryat</logicalname>
+  </attribute>
+  <description>nfi_shipment - Estimated Delivery At Form fill opt out</description>
+  <entity>
+    <logicalname>nfi_shipment</logicalname>
+  </entity>
+  <iscustomizable>1</iscustomizable>
+  <scope>1</scope>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</aiskillconfig>
