@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{dbb9dee4-b784-4eda-b8b2-ce25a1d2894c}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="nfi_shipmentreference" select="1" icon="1" preview="1">
+        <row name="result" id="nfi_shipmentid">
+          <cell name="nfi_shipmentreference" width="300" />
+          <cell name="createdon" width="125" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>1</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="nfi_shipment">
+          <attribute name="nfi_shipmentid" />
+          <attribute name="nfi_shipmentreference" />
+          <attribute name="createdon" />
+          <order attribute="nfi_shipmentreference" descending="false" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Shipment Advanced Find View" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

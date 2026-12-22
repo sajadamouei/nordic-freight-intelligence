@@ -116,6 +116,8 @@ Test cases will cover:
 - API failures and timeouts
 - Missing investigation evidence
 - Unauthorized access and actions
+- Duplicate identifiers containing hidden whitespace
+- Inconsistent identifier casing and formatting
 
 Regulatory scenarios will use documented, versioned test
 rules. Evaluation does not establish legal compliance.

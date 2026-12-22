@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>1</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{e9f9170d-70c9-4246-bb46-7d82d6340afd}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="nfi_exceptionreference" select="1" icon="1" preview="1">
+        <row name="result" id="nfi_exceptionid">
+          <cell name="nfi_exceptionreference" width="300" />
+          <cell name="createdon" width="125" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>4</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="nfi_exception">
+          <attribute name="nfi_exceptionid" />
+          <attribute name="nfi_exceptionreference" />
+          <attribute name="createdon" />
+          <order attribute="nfi_exceptionreference" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <filter type="or" isquickfindfields="1">
+            <condition attribute="nfi_exceptionreference" operator="like" value="{0}" />
+          </filter>
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Quick Find Active Exceptions" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>
