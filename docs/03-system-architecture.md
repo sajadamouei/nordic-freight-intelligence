@@ -156,7 +156,11 @@ this operational foundation.
 
 ## 11. Architecture Status
 
-Proposed architecture.
+The [manual booking intake workflow](06-power-automate-workflows.md)
+is implemented in Power Automate. It writes bookings directly to
+Dataverse and uses the Source Event Key alternate key for uniqueness.
+
+The broader architecture remains a proposal.
 
 Technology choices and component boundaries may evolve
 based on implementation findings, licensing constraints,
