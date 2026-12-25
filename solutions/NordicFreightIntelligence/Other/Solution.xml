@@ -6,7 +6,7 @@
       <LocalizedName description="Nordic Freight Intelligence" languagecode="1033" />
     </LocalizedNames>
     <Descriptions />
-    <Version>0.1.0.3</Version>
+    <Version>0.1.0.4</Version>
     <Managed>0</Managed>
     <Publisher>
       <UniqueName>NordicFreightIntelligence</UniqueName>
@@ -88,6 +88,7 @@
       <RootComponent type="1" schemaName="nfi_validationresult" behavior="0" />
       <RootComponent type="1" schemaName="nfi_validationrule" behavior="0" />
       <RootComponent type="1" schemaName="nfi_validationrun" behavior="0" />
+      <RootComponent type="29" id="{5cc9a6d8-1bfe-f111-a2d0-6045bd9c033b}" behavior="0" />
       <RootComponent type="9" schemaName="nfi_severitychoice" behavior="0" />
       <RootComponent type="9" schemaName="nfi_transportscenariochoice" behavior="0" />
     </RootComponents>

@@ -1,0 +1,262 @@
+{
+  "properties": {
+    "connectionReferences": {
+      "shared_commondataserviceforapps": {
+        "runtimeSource": "embedded",
+        "connection": {
+          "connectionReferenceLogicalName": "nfi_sharedcommondataserviceforapps_6c9be"
+        },
+        "api": {
+          "name": "shared_commondataserviceforapps"
+        }
+      }
+    },
+    "definition": {
+      "$schema": "https://schema.management.azure.com/providers/Microsoft.Logic/schemas/2016-06-01/workflowdefinition.json#",
+      "contentVersion": "1.0.0.0",
+      "parameters": {
+        "$authentication": {
+          "defaultValue": {},
+          "type": "SecureObject"
+        },
+        "$connections": {
+          "defaultValue": {},
+          "type": "Object"
+        }
+      },
+      "triggers": {
+        "manual": {
+          "metadata": {
+            "operationMetadataId": "96c7aa2a-fdfd-42c1-b380-9c3b61078621"
+          },
+          "type": "Request",
+          "kind": "Button",
+          "inputs": {
+            "schema": {
+              "type": "object",
+              "properties": {
+                "text": {
+                  "title": "Source Event ID",
+                  "type": "string",
+                  "x-ms-dynamically-added": true,
+                  "description": "Please enter your input",
+                  "x-ms-content-hint": "TEXT"
+                },
+                "text_1": {
+                  "title": "Original Request",
+                  "type": "string",
+                  "x-ms-dynamically-added": true,
+                  "description": "Please enter your input",
+                  "x-ms-content-hint": "TEXT"
+                },
+                "text_2": {
+                  "title": "Sender Email",
+                  "type": "string",
+                  "x-ms-dynamically-added": true,
+                  "description": "Please enter your input",
+                  "x-ms-content-hint": "TEXT"
+                }
+              },
+              "required": [
+                "text",
+                "text_1",
+                "text_2"
+              ]
+            }
+          }
+        }
+      },
+      "actions": {
+        "Process_Booking": {
+          "actions": {
+            "Raw_Event_ID": {
+              "metadata": {
+                "operationMetadataId": "95b550f7-72a9-4c4e-9ef8-b7e44c99dffe"
+              },
+              "type": "Compose",
+              "inputs": "@triggerBody()['text']"
+            },
+            "Original_Request": {
+              "runAfter": {
+                "Raw_Event_ID": [
+                  "Succeeded"
+                ]
+              },
+              "metadata": {
+                "operationMetadataId": "e275937f-83b0-4d47-8e03-75bf112cf7fe"
+              },
+              "type": "Compose",
+              "inputs": "@triggerBody()['text_1']"
+            },
+            "Sender_Email": {
+              "runAfter": {
+                "Original_Request": [
+                  "Succeeded"
+                ]
+              },
+              "metadata": {
+                "operationMetadataId": "73c082bd-a028-4075-b373-f781534fafc6"
+              },
+              "type": "Compose",
+              "inputs": "@triggerBody()['text_2']"
+            },
+            "Source_Event_Key": {
+              "runAfter": {
+                "Sender_Email": [
+                  "Succeeded"
+                ]
+              },
+              "metadata": {
+                "operationMetadataId": "4488fcbe-2319-475f-9df0-087fc752dc83"
+              },
+              "type": "Compose",
+              "inputs": "@concat('MANUAL:', toLower(trim(string(outputs('Raw_Event_ID')))))"
+            },
+            "Validate_Input": {
+              "actions": {
+                "Terminate_Invalid_Input": {
+                  "metadata": {
+                    "operationMetadataId": "cfbbaa61-41b8-4798-9a41-d38c429c5c1f"
+                  },
+                  "type": "Terminate",
+                  "inputs": {
+                    "runStatus": "Failed",
+                    "runError": {
+                      "code": "InvalidInput",
+                      "message": "Invalid booking intake payload."
+                    }
+                  }
+                }
+              },
+              "runAfter": {
+                "Source_Event_Key": [
+                  "Succeeded"
+                ]
+              },
+              "else": {
+                "actions": {
+                  "Find_Existing_Booking": {
+                    "metadata": {
+                      "operationMetadataId": "f32538d0-3547-4604-95f8-29b878f1ba1d"
+                    },
+                    "type": "OpenApiConnection",
+                    "inputs": {
+                      "parameters": {
+                        "entityName": "nfi_bookings",
+                        "$select": "nfi_bookingid,nfi_sourceeventkey",
+                        "$filter": "@concat(\r\n    'nfi_sourceeventkey eq ',\r\n    decodeUriComponent('%27'),\r\n    replace(\r\n        outputs('Source_Event_Key'),\r\n        decodeUriComponent('%27'),\r\n        decodeUriComponent('%27%27')\r\n    ),\r\n    decodeUriComponent('%27')\r\n)",
+                        "$top": 1
+                      },
+                      "host": {
+                        "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps",
+                        "operationId": "ListRecords",
+                        "connectionName": "shared_commondataserviceforapps"
+                      }
+                    }
+                  },
+                  "Check_Duplicate": {
+                    "actions": {
+                      "Duplicate_Booking_Skipped": {
+                        "metadata": {
+                          "operationMetadataId": "ff09bd49-e9fb-41b4-985c-16672728141a"
+                        },
+                        "type": "Compose",
+                        "inputs": "Duplicate booking skipped."
+                      }
+                    },
+                    "runAfter": {
+                      "Find_Existing_Booking": [
+                        "Succeeded"
+                      ]
+                    },
+                    "else": {
+                      "actions": {
+                        "Create_Booking": {
+                          "metadata": {
+                            "operationMetadataId": "5e036444-d366-4092-bc5c-731d5561f67e"
+                          },
+                          "type": "OpenApiConnection",
+                          "inputs": {
+                            "parameters": {
+                              "entityName": "nfi_bookings",
+                              "item/nfi_bookingreference": "@concat('BKG-', guid())",
+                              "item/nfi_bookingstatus": 872010000,
+                              "item/nfi_intakechannel": 872010001,
+                              "item/nfi_originalrequest": "@outputs('Original_Request')",
+                              "item/nfi_receivedat": "@utcNow()",
+                              "item/nfi_senderemail": "@outputs('Sender_Email')",
+                              "item/nfi_sourceeventkey": "@outputs('Source_Event_Key')"
+                            },
+                            "host": {
+                              "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps",
+                              "operationId": "CreateRecord",
+                              "connectionName": "shared_commondataserviceforapps"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "expression": {
+                      "equals": [
+                        "@greater(length(body('Find_Existing_Booking')?['value']), 0)",
+                        "@true"
+                      ]
+                    },
+                    "metadata": {
+                      "operationMetadataId": "ac122c41-36e3-456b-8824-db5aee3089ed"
+                    },
+                    "type": "If"
+                  }
+                }
+              },
+              "expression": {
+                "equals": [
+                  "@or(\r\n    empty(trim(string(outputs('Raw_Event_ID')))),\r\n    empty(trim(string(outputs('Original_Request')))),\r\n    greater(length(outputs('Source_Event_Key')), 100),\r\n    greater(length(outputs('Original_Request')), 20000),\r\n    greater(length(string(outputs('Sender_Email'))), 254)\r\n)",
+                  "@true"
+                ]
+              },
+              "metadata": {
+                "operationMetadataId": "c8603678-37db-41df-bc7c-67eed9c6423e"
+              },
+              "type": "If"
+            }
+          },
+          "runAfter": {},
+          "metadata": {
+            "operationMetadataId": "681f9b60-9b84-4db4-bc72-70cb37a00343"
+          },
+          "type": "Scope"
+        },
+        "Handle_Failure": {
+          "actions": {
+            "Terminate_Processing_Failure": {
+              "metadata": {
+                "operationMetadataId": "40afd927-de6d-46e6-b8de-dd41d45e37ad"
+              },
+              "type": "Terminate",
+              "inputs": {
+                "runStatus": "Failed",
+                "runError": {
+                  "code": "BookingProcessingFailed",
+                  "message": "Booking intake processing failed."
+                }
+              }
+            }
+          },
+          "runAfter": {
+            "Process_Booking": [
+              "Failed",
+              "TimedOut"
+            ]
+          },
+          "metadata": {
+            "operationMetadataId": "86bbc276-aeda-4a04-9507-95c67d8ca483"
+          },
+          "type": "Scope"
+        }
+      }
+    },
+    "templateName": null
+  },
+  "schemaVersion": "1.0.0.0"
+}

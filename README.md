@@ -28,6 +28,12 @@ Improve operational efficiency, data quality, cross-border shipment readiness, a
 
 Under development.
 
+Batch A is complete in solution version `0.1.0.4`.
+The manual booking intake flow validates requests, checks for
+duplicates, and creates booking records in Dataverse.
+See [Power Automate workflows](docs/06-power-automate-workflows.md)
+for the field mappings, functional test results, and limitations.
+
 ## Data and Integration
 
 The platform uses synthetic operational datasets, public reference
