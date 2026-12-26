@@ -5,26 +5,50 @@
     <IntroducedVersion>1.0</IntroducedVersion>
     <FormPresentation>1</FormPresentation>
     <FormActivationState>1</FormActivationState>
-    <form>
+    <form headerdensity="HighWithControls">
       <tabs>
-        <tab verticallayout="true" id="{5a97b5cd-e9bc-4748-ba0d-6a720dbe5061}" IsUserDefined="1">
+        <tab verticallayout="true" id="{5a97b5cd-e9bc-4748-ba0d-6a720dbe5061}" IsUserDefined="1" name="tab_customer_details">
           <labels>
-            <label description="General" languagecode="1033" />
+            <label description="Customer Details" languagecode="1033" />
           </labels>
           <columns>
             <column width="100%">
               <sections>
-                <section showlabel="false" showbar="false" IsUserDefined="0" id="{2faf4a5f-5b46-4684-8752-c537f9c17f05}">
+                <section showlabel="true" showbar="false" IsUserDefined="0" id="{2faf4a5f-5b46-4684-8752-c537f9c17f05}" name="section_customer_information">
                   <labels>
-                    <label description="General" languagecode="1033" />
+                    <label description="Customer Information" languagecode="1033" />
                   </labels>
                   <rows>
+                    <row>
+                      <cell id="{ec9cbec3-b290-45c7-bb33-0a1f6a4696ce}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Customer Reference" languagecode="1033" />
+                        </labels>
+                        <control id="nfi_customerreference" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="nfi_customerreference" disabled="false" />
+                      </cell>
+                    </row>
                     <row>
                       <cell id="{f7ec90e7-c1b5-43ad-9aa8-e6f95fa0487f}">
                         <labels>
                           <label description="Customer Name" languagecode="1033" />
                         </labels>
                         <control id="nfi_customername" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="nfi_customername" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{f15e18d6-9c76-4b89-b1d6-95432fbdcf71}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Country Code" languagecode="1033" />
+                        </labels>
+                        <control id="nfi_countrycode" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="nfi_countrycode" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{b3b3b217-07d8-4bb8-8ec6-d896a2bb3c36}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Contact Email" languagecode="1033" />
+                        </labels>
+                        <control id="nfi_contactemail" classid="{ADA2203E-B4CD-49BE-9DDF-234642B43B52}" datafieldname="nfi_contactemail" disabled="false" />
                       </cell>
                     </row>
                     <row>
@@ -42,14 +66,59 @@
           </columns>
         </tab>
       </tabs>
+      <header id="{5769f327-65dd-4467-8b39-1df8eb9c9293}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{02e85863-cc5a-4c73-947b-ed779ef42201}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{35a2f8dc-532b-422c-a05c-e298a9356988}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{fed45482-fa80-4c25-802d-faf373e54f3a}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </header>
+      <footer id="{90b7358c-186a-4e78-aeee-f14ab764b604}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{b65510ac-d26b-426f-aa91-85526524d902}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{37148525-6deb-40d4-850f-5b9ee6bb5a83}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{3dd61b6e-b435-4848-85cf-8a39ab4ddc21}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </footer>
+      <DisplayConditions Order="0" FallbackForm="true">
+        <Everyone />
+      </DisplayConditions>
     </form>
     <IsCustomizable>1</IsCustomizable>
     <CanBeDeleted>1</CanBeDeleted>
     <LocalizedNames>
-      <LocalizedName description="Information" languagecode="1033" />
+      <LocalizedName description="NFI - Customer Management" languagecode="1033" />
     </LocalizedNames>
     <Descriptions>
-      <Description description="A form for this entity." languagecode="1033" />
+      <Description description="Operator form for managing customer reference and contact information." languagecode="1033" />
     </Descriptions>
   </systemform>
 </forms>

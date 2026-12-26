@@ -6,7 +6,7 @@
       <LocalizedName description="Nordic Freight Intelligence" languagecode="1033" />
     </LocalizedNames>
     <Descriptions />
-    <Version>0.1.0.4</Version>
+    <Version>0.1.0.5</Version>
     <Managed>0</Managed>
     <Publisher>
       <UniqueName>NordicFreightIntelligence</UniqueName>
@@ -89,9 +89,24 @@
       <RootComponent type="1" schemaName="nfi_validationrule" behavior="0" />
       <RootComponent type="1" schemaName="nfi_validationrun" behavior="0" />
       <RootComponent type="29" id="{5cc9a6d8-1bfe-f111-a2d0-6045bd9c033b}" behavior="0" />
+      <RootComponent type="62" schemaName="nfi_NordicFreightOperations" behavior="0" />
+      <RootComponent type="80" schemaName="nfi_NordicFreightOperations" behavior="0" />
       <RootComponent type="9" schemaName="nfi_severitychoice" behavior="0" />
       <RootComponent type="9" schemaName="nfi_transportscenariochoice" behavior="0" />
     </RootComponents>
-    <MissingDependencies />
+    <MissingDependencies>
+      <MissingDependency>
+        <Required type="61" schemaName="msdyn_/Images/AppModule_Default_Icon.png" displayName="msdyn_/Images/AppModule_Default_Icon.png" solution="AppModuleWebResources (2.5)">
+          <package appName="AppModule Web Resources Package" version="2.5">AppModuleWebResources (2.5)</package>
+        </Required>
+        <Dependent type="80" schemaName="nfi_NordicFreightOperations" displayName="Nordic Freight Operations" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="SettingDefinition" displayName="AppChannel" solution="msdyn_AppFrameworkInfraExtensions (1.0.0.28)" id.uniquename="AppChannel">
+          <package appName="PowerAppsAppFramework Package" version="1.0.0.30">PowerAppsAppFramework_Anchor (1.0.0.30)</package>
+        </Required>
+        <Dependent type="AppSetting" displayName="parentappmoduleid.uniquename=nfi_NordicFreightOperations,settingdefinitionid.uniquename=AppChannel" id.parentappmoduleid.uniquename="nfi_NordicFreightOperations" id.settingdefinitionid.uniquename="AppChannel" />
+      </MissingDependency>
+    </MissingDependencies>
   </SolutionManifest>
 </ImportExportXml>

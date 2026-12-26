@@ -147,9 +147,22 @@ The repository will maintain:
 
 ## 9. Evaluation Status
 
-Evaluation methodology defined.
+The [manual intake tests](06-power-automate-workflows.md) and
+[Batch B operator tests](07-operator-application.md) cover functional
+behavior. The two synthetic operator fixtures are reserved for Batch C
+validation testing.
 
-Quantitative acceptance targets, dataset sizes, and measured
-results will be established during implementation.
+Batch B recorded seven passes and one partial pass. The view tests
+confirmed inclusion and descending order. Runtime exclusion and
+fresh booking creation after Outlook reference cleanup remain untested.
 
-No experimental performance results have been recorded yet.
+### 9.1. Integrity Verification
+
+On 2026-12-26, the offline suite recorded 10 passes and 0 failures.
+Live metadata verification passed for eight Dataverse tables,
+92 expected custom columns, 11 restricted relationships, and
+10 active alternate keys. See the [table counts](05-data-model.md).
+Optional integration tests and Solution Checker were not run.
+
+Quantitative acceptance targets, dataset sizes, and experimental
+performance results remain open.

@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<AppModule>
+  <UniqueName>nfi_NordicFreightOperations</UniqueName>
+  <IntroducedVersion>0.1.0.4</IntroducedVersion>
+  <WebResourceId>953b9fac-1e5e-e611-80d6-00155ded156f</WebResourceId>
+  <OptimizedFor></OptimizedFor>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+  <FormFactor>1</FormFactor>
+  <ClientType>4</ClientType>
+  <NavigationType>0</NavigationType>
+  <AppModuleComponents>
+    <AppModuleComponent type="1" schemaName="nfi_booking" />
+    <AppModuleComponent type="1" schemaName="nfi_customer" />
+    <AppModuleComponent type="60" id="{a71f0922-f449-436e-a36c-3066b06cd42e}" />
+    <AppModuleComponent type="60" id="{26f7b809-c4dd-4d98-aca2-d66aa86204e7}" />
+    <AppModuleComponent type="62" schemaName="nfi_NordicFreightOperations" />
+  </AppModuleComponents>
+  <AppModuleRoleMaps>
+    <Role id="{627090ff-40a3-4053-8790-584edc5be201}" />
+    <Role id="{119f245c-3cc8-4b62-b31c-d1a046ced15d}" />
+  </AppModuleRoleMaps>
+  <LocalizedNames>
+    <LocalizedName description="Nordic Freight Operations" languagecode="1033" />
+  </LocalizedNames>
+  <Descriptions>
+    <Description description="Operator workspace for freight booking enrichment, validation and exception management." languagecode="1033" />
+  </Descriptions>
+  <appsettings>
+    <appsetting settingdefinitionid.uniquename="AppChannel">
+      <iscustomizable>1</iscustomizable>
+      <value>1</value>
+    </appsetting>
+  </appsettings>
+</AppModule>

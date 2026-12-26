@@ -8,6 +8,24 @@ data platform.
 Custom tables use the `nfi` publisher prefix and share
 a relational data model.
 
+### Verified Schema
+
+Live metadata verification on 2026-12-26 confirmed the following
+custom column counts, 11 restricted relationships, and 10 active
+alternate keys.
+
+| Table | Custom columns |
+|---|---:|
+| Booking | 18 |
+| Customer | 5 |
+| Document | 10 |
+| Exception | 12 |
+| Shipment | 18 |
+| ValidationResult | 8 |
+| ValidationRule | 12 |
+| ValidationRun | 9 |
+| **Total** | **92** |
+
 ## 2. Customer Table
 
 Stores organizations requesting freight transportation services.
@@ -83,3 +101,18 @@ The detailed database error was not captured.
 
 The hidden-whitespace scenario will be included in the
 future evaluation dataset.
+
+## 3. Booking and Customer Association
+
+The [operator application](07-operator-application.md) uses the
+existing optional Booking lookup `nfi_customer` to link a Customer
+record manually. The customer reference identifies the customer,
+while the lookup stores the association. A booking can be saved
+with the customer and requested weight missing.
+
+The manual intake workflow uses the Booking alternate key on
+`nfi_sourceeventkey` to prevent duplicates. Booking Review displays
+the key and original request as read-only controls. These restrictions
+apply only to the form. Dataverse permissions govern data access.
+
+Batch B introduced no tables, columns, alternate keys, or relationships.

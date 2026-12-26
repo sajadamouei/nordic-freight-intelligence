@@ -10,27 +10,13 @@
   <OrganizationSettings />
   <optionsets />
   <CustomControls />
+  <AppModuleSiteMaps />
+  <AppModules />
   <EntityDataProviders />
   <connectionreferences>
     <connectionreference connectionreferencelogicalname="nfi_sharedcommondataserviceforapps_6c9be">
       <connectionreferencedisplayname>Microsoft Dataverse NordicFreightIntelligence-6c9be</connectionreferencedisplayname>
       <connectorid>/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps</connectorid>
-      <iscustomizable>1</iscustomizable>
-      <promptingbehavior>0</promptingbehavior>
-      <statecode>0</statecode>
-      <statuscode>1</statuscode>
-    </connectionreference>
-    <connectionreference connectionreferencelogicalname="nfi_sharedoffice365_5bdf3">
-      <connectionreferencedisplayname>Office 365 Outlook NordicFreightIntelligence-5bdf3</connectionreferencedisplayname>
-      <connectorid>/providers/Microsoft.PowerApps/apis/shared_office365</connectorid>
-      <iscustomizable>1</iscustomizable>
-      <promptingbehavior>0</promptingbehavior>
-      <statecode>0</statecode>
-      <statuscode>1</statuscode>
-    </connectionreference>
-    <connectionreference connectionreferencelogicalname="nfi_sharedoffice365_e3e89">
-      <connectionreferencedisplayname>Office 365 Outlook NordicFreightIntelligence-e3e89</connectionreferencedisplayname>
-      <connectorid>/providers/Microsoft.PowerApps/apis/shared_office365</connectorid>
       <iscustomizable>1</iscustomizable>
       <promptingbehavior>0</promptingbehavior>
       <statecode>0</statecode>
