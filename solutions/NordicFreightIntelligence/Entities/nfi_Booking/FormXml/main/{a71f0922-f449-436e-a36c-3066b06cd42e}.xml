@@ -1,0 +1,274 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{a71f0922-f449-436e-a36c-3066b06cd42e}</formid>
+    <IntroducedVersion>0.1.0.4</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form headerdensity="HighReadOnlyValues" shownavigationbar="false">
+      <tabs>
+        <tab verticallayout="true" id="{c685f354-f9bf-48f1-8375-80bb3b482d5a}" IsUserDefined="1" labelid="{7643414a-8fce-4264-938f-1d2cce1a82c7}" name="tab_booking_review">
+          <labels>
+            <label description="Booking Review" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="true" showbar="false" IsUserDefined="0" id="{06c2f4b3-a979-47b3-b78c-58a8e4905ee7}" columns="11" name="section_intake_traceability" celllabelposition="Top" labelid="{94b00590-ba66-4a24-9002-de55b5a5df90}">
+                  <labels>
+                    <label description="Intake and traceability" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{8fca8fe8-76f0-41e5-9b58-1300f1774c33}" colspan="1" labelid="{51502e90-fe49-48c9-a7c8-22f1207c6038}">
+                        <labels>
+                          <label description="Booking Reference" languagecode="1033" />
+                        </labels>
+                        <control id="nfi_bookingreference" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="nfi_bookingreference" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{81b44910-5df0-4af5-9d9e-cd091c68e923}" visible="false" labelid="{b939c70a-5f37-4afd-af20-48d1ac1a2f06}">
+                        <labels>
+                          <label description="Owner" languagecode="1033" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" disabled="true" />
+                      </cell>
+                      <cell locklevel="0" id="{55add396-d310-4268-a5ca-151dd126d0a1}" labelid="{0ad4174d-6529-4d4d-b0fe-f28cef9a5173}">
+                        <labels>
+                          <label description="" languagecode="1033" />
+                        </labels>
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{36fb6c5d-ccc9-49a5-ad5e-ce923ef609f6}" locklevel="0" colspan="1" rowspan="1" labelid="{250a1d92-956d-4318-b353-68c3d0d6af3c}">
+                        <labels>
+                          <label description="Intake Channel" languagecode="1033" />
+                        </labels>
+                        <control id="nfi_intakechannel" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="nfi_intakechannel" disabled="true" />
+                      </cell>
+                      <cell id="{2ffd7925-990c-4069-b86d-8fd5813f49e6}" locklevel="0" colspan="1" rowspan="1" labelid="{a3d69216-7e07-4c67-adde-b745447d6b15}">
+                        <labels>
+                          <label description="Booking Status" languagecode="1033" />
+                        </labels>
+                        <control id="nfi_bookingstatus" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="nfi_bookingstatus" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{fb1ac850-1357-4e43-bf5c-03604e3be52a}" locklevel="0" colspan="1" rowspan="1" labelid="{8c1f3bc2-75d1-410c-a9ad-ea7da3995fd5}">
+                        <labels>
+                          <label description="Sender Email" languagecode="1033" />
+                        </labels>
+                        <control id="nfi_senderemail" classid="{ADA2203E-B4CD-49BE-9DDF-234642B43B52}" datafieldname="nfi_senderemail" disabled="true" />
+                      </cell>
+                      <cell id="{cfa86e0e-cd68-4f9c-8cdc-8abe38ac00b3}" locklevel="0" colspan="1" rowspan="1" labelid="{4fd5746c-98e1-49c0-b33b-8c66dee03abd}">
+                        <labels>
+                          <label description="Source Event Key" languagecode="1033" />
+                        </labels>
+                        <control id="nfi_sourceeventkey" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="nfi_sourceeventkey" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell locklevel="0" id="{cc87a806-9484-4043-82a5-20489ab49f96}" labelid="{ee642c3c-f3a2-491e-bfa7-621982d63f0e}">
+                        <labels>
+                          <label description="" languagecode="1033" />
+                        </labels>
+                      </cell>
+                      <cell id="{378ba3c2-382b-4357-8d7f-a12e9973be27}" locklevel="0" colspan="1" rowspan="1" labelid="{c75289a1-44d6-4adb-9641-1a7531bb2b22}">
+                        <labels>
+                          <label description="Received At" languagecode="1033" />
+                        </labels>
+                        <control id="nfi_receivedat" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="nfi_receivedat" disabled="true" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+                <section name="section_original_request" id="5135c527-6371-4803-9d32-47835e2a466a" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" layout="varwidth" celllabelalignment="Left" celllabelposition="Left" columns="1" labelwidth="115" labelid="{c87ec94f-ee62-4a53-90c5-6a64099bc55d}">
+                  <labels>
+                    <label description="Original request" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row />
+                    <row>
+                      <cell id="{b3bcbe37-d374-44d9-8dbe-e9183b5b1ed0}" locklevel="0" colspan="1" rowspan="1" labelid="{20d08f42-f578-4650-b26b-7e8412d10960}">
+                        <labels>
+                          <label description="Original Request" languagecode="1033" />
+                        </labels>
+                        <control id="nfi_originalrequest" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="nfi_originalrequest" disabled="true" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+                <section name="section_customer_information" id="71ffa68e-d544-4045-9b06-8442f790e684" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" layout="varwidth" celllabelalignment="Left" celllabelposition="Left" columns="1" labelwidth="115" labelid="{f21003b9-c01b-4ea2-9e3c-37effdd67e85}">
+                  <labels>
+                    <label description="Customer information" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row />
+                    <row>
+                      <cell id="{7c3c84cb-c3da-4b7b-ba5b-a4d66bd75c46}" locklevel="0" colspan="1" rowspan="1" labelid="{322157f1-5afb-4816-bd6a-90bc2cfb472e}">
+                        <labels>
+                          <label description="Customer" languagecode="1033" />
+                        </labels>
+                        <control id="nfi_customer" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="nfi_customer" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+                <section name="section_route_information" id="b120b292-d217-4ba3-bf74-e228859aa012" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" layout="varwidth" celllabelalignment="Left" celllabelposition="Left" columns="11" labelwidth="115" labelid="{011fb736-ff4a-4651-a617-53e837f4d1dd}">
+                  <labels>
+                    <label description="Route information" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row />
+                    <row>
+                      <cell id="{8d422a25-bfd7-47a1-8ba8-b2f3775abcdc}" locklevel="0" colspan="1" rowspan="1" labelid="{8661ecb8-ed1a-4726-8f49-66bff20ad75d}">
+                        <labels>
+                          <label description="Origin City" languagecode="1033" />
+                        </labels>
+                        <control id="nfi_origincity" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="nfi_origincity" disabled="false" />
+                      </cell>
+                      <cell id="{97c8964a-9e31-42ee-b51c-91d533fa31cc}" locklevel="0" colspan="1" rowspan="1" labelid="{9096f33a-37b4-4d0c-84b0-538463ade33f}">
+                        <labels>
+                          <label description="Origin Country Code" languagecode="1033" />
+                        </labels>
+                        <control id="nfi_origincountrycode" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="nfi_origincountrycode" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{798c43de-0653-44ad-8425-929c495bf71b}" locklevel="0" colspan="1" rowspan="1" labelid="{d00b6837-1b04-47bb-82b9-fd279f1d507b}">
+                        <labels>
+                          <label description="Destination City" languagecode="1033" />
+                        </labels>
+                        <control id="nfi_destinationcity" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="nfi_destinationcity" disabled="false" />
+                      </cell>
+                      <cell id="{f423b626-e299-49bf-be75-81ba2940418a}" locklevel="0" colspan="1" rowspan="1" labelid="{59fa38b4-fd93-4db5-b77f-3a190b84d659}">
+                        <labels>
+                          <label description="Destination Country Code" languagecode="1033" />
+                        </labels>
+                        <control id="nfi_destinationcountrycode" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="nfi_destinationcountrycode" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{eb6de14f-33b5-49eb-b526-1e37a80fc692}" locklevel="0" colspan="1" rowspan="1" labelid="{1c5111f1-4044-48c3-a626-069988e0df9f}">
+                        <labels>
+                          <label description="Destination Address" languagecode="1033" />
+                        </labels>
+                        <control id="nfi_destinationaddress" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="nfi_destinationaddress" disabled="false" />
+                      </cell>
+                      <cell locklevel="0" id="{dc6c67fe-4b29-491c-80af-49736d574593}" labelid="{6d6786fa-1e14-4c65-a6dd-f22c67011c86}">
+                        <labels>
+                          <label description="" languagecode="1033" />
+                        </labels>
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+                <section name="section_cargo_information" id="639f92a6-372b-4518-be4a-76a590006445" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" layout="varwidth" celllabelalignment="Left" celllabelposition="Left" columns="11" labelwidth="115" labelid="{69447139-a801-4fb4-b5a8-49ffec3316bd}">
+                  <labels>
+                    <label description="Cargo information" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row />
+                    <row>
+                      <cell id="{483b56a3-b0a1-4c8f-883f-d1f4e1b084c9}" locklevel="0" colspan="2" rowspan="1" auto="false" labelid="{8e97f088-e406-488b-8af2-3954e558db0e}">
+                        <labels>
+                          <label description="Goods Description" languagecode="1033" />
+                        </labels>
+                        <control id="nfi_goodsdescription" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="nfi_goodsdescription" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{e14a144f-a169-4694-8321-ec3dc6944b42}" locklevel="0" colspan="1" rowspan="1" labelid="{7167f7e5-5fd0-4bc0-bddc-7d2097a710f6}">
+                        <labels>
+                          <label description="Requested Pallet Count" languagecode="1033" />
+                        </labels>
+                        <control id="nfi_requestedpalletcount" classid="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" datafieldname="nfi_requestedpalletcount" disabled="false" />
+                      </cell>
+                      <cell id="{ecfc5efa-e4e5-42ea-86e9-90110707d524}" locklevel="0" colspan="1" rowspan="1" labelid="{b901643f-dd22-4e4e-aed6-6026ead9bb68}">
+                        <labels>
+                          <label description="Requested Weight KG" languagecode="1033" />
+                        </labels>
+                        <control id="nfi_requestedweightkg" classid="{C3EFE0C3-0EC6-42BE-8349-CBD9079DFD8E}" datafieldname="nfi_requestedweightkg" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+                <section name="section_scheduling" id="472b567c-6d4c-4a23-811d-cba7c5bfe76f" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" layout="varwidth" celllabelalignment="Left" celllabelposition="Left" columns="1" labelwidth="115" labelid="{78e91d19-b226-4ea7-82cc-3169bee5abce}">
+                  <labels>
+                    <label description="Scheduling" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row />
+                    <row>
+                      <cell id="{2819d21d-1711-4231-985d-253738c9eabe}" locklevel="0" colspan="1" rowspan="1" labelid="{f190dd21-d5cc-404c-b1a8-b0211eb0bfd8}">
+                        <labels>
+                          <label description="Requested Pickup Date" languagecode="1033" />
+                        </labels>
+                        <control id="nfi_requestedpickupdate" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="nfi_requestedpickupdate" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+      <header id="{849000c2-a9dc-4bae-9fb4-cd13bf69f5b1}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{18322bad-1bd9-4478-ac21-8db167599d37}" showlabel="false" labelid="{85c8b0ab-7824-45aa-91ad-1b405c78b08e}">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{8af233bd-7b4a-4bb5-9045-b248fed58d5f}" showlabel="false" labelid="{dee95590-b03a-417e-ae7f-e01296bdff48}">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{30a39cd3-f75d-42a4-aaf2-01b3bc096539}" showlabel="false" labelid="{dd2b046e-c7b0-4380-901c-d2a43e3e5afe}">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </header>
+      <footer id="{c79a765d-18db-4da0-b149-0d248e5030d2}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{7526dec6-3181-4466-aace-6c83f2f8ba95}" showlabel="false" labelid="{524acb66-a8bc-4f5b-9d13-adc29ff13677}">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{a602c586-124c-4c1b-a3d6-004affdbd80a}" showlabel="false" labelid="{4c3ba7db-3914-4282-9f99-cf74b1e30798}">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{2475d6c3-dd2b-4cfb-93c8-aa660269b6f0}" showlabel="false" labelid="{cc0da7ea-0a6a-4a2c-96b3-ddccf447e752}">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </footer>
+      <DisplayConditions Order="1" FallbackForm="true">
+        <Role Id="{627090ff-40a3-4053-8790-584edc5be201}" />
+        <Role Id="{119f245c-3cc8-4b62-b31c-d1a046ced15d}" />
+      </DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="NFI - Booking Review" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="Operator form for reviewing booking intake information and enriching structured business fields." languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>

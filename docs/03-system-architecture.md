@@ -6,7 +6,10 @@ The platform follows a modular, layered architecture that
 separates user interfaces, AI capabilities, business workflows,
 operational data, and external system integrations.
 
-## 2. Architecture Diagram
+## 2. Target Architecture
+
+The diagram shows the planned platform. Section 11 describes
+the implemented components.
 
 ```mermaid
 flowchart TD
@@ -50,7 +53,7 @@ flowchart TD
     class DV,KB data
 ```
 
-## 3. Technology Responsibilities
+## 3. Planned Technology Responsibilities
 
 | Component | Responsibility |
 |---|---|
@@ -63,7 +66,7 @@ flowchart TD
 | Knowledge sources | Regulatory and procedural information |
 | Evaluation framework | Reproducible testing and performance measurement |
 
-## 4. Business Modules
+## 4. Planned Business Modules
 
 - Booking Management
 - Shipment Readiness
@@ -75,25 +78,13 @@ flowchart TD
 Modules share a common data model and communicate through
 explicit interfaces and reusable workflows.
 
-## 5. Preliminary Data Model
+## 5. Dataverse Data Model
 
-The initial operational entities include:
+The [data model](05-data-model.md) covers eight implemented tables.
+Batch B uses the existing Booking and Customer tables, their
+relationship, and the Source Event Key alternate key.
 
-- Customer
-- Booking
-- Shipment
-- Document
-- Validation Rule
-- Validation Result
-- Exception
-- Investigation
-- Integration Event
-- Audit Record
-
-Detailed schemas and relationships will be defined during
-Dataverse implementation.
-
-## 6. Data Ownership
+## 6. Planned Data Ownership
 
 Dataverse manages application-specific operational data,
 validation results, exceptions, and investigation records.
@@ -104,7 +95,7 @@ execution data.
 External systems communicate through defined API contracts.
 External records are referenced or synchronized when necessary.
 
-## 7. AI Architecture
+## 7. Planned AI Architecture
 
 The AI layer supports:
 
@@ -120,7 +111,7 @@ appropriate validation has been performed.
 Deterministic rules and qualified human review govern
 sensitive operational decisions.
 
-## 8. Reliability and Security
+## 8. Reliability and Security Goals
 
 The architecture supports:
 
@@ -134,25 +125,18 @@ The architecture supports:
 
 ## 9. Application Lifecycle Management
 
-Power Platform components will be organized into solutions.
+The Nordic Freight Intelligence solution packages the Dataverse
+schema, manual intake workflow, and operator application.
 
 GitHub will maintain version-controlled documentation,
 exported solution components, service code, synthetic datasets,
 test cases, and evaluation results.
 
-## 10. Initial Implementation Scope
+## 10. Planned Extensions
 
-The first implementation will establish:
-
-1. A Power Platform solution.
-2. Core Dataverse tables and relationships.
-3. A synthetic shipment dataset.
-4. A deterministic readiness validation workflow.
-5. Automatic exception creation.
-6. A basic operational dashboard.
-
-AI investigation and external integrations will extend
-this operational foundation.
+Future work includes deterministic booking validation, shipment
+creation, readiness checks, automatic exception creation, operational
+dashboards, AI extraction and investigation, and external integrations.
 
 ## 11. Architecture Status
 
@@ -160,7 +144,16 @@ The [manual booking intake workflow](06-power-automate-workflows.md)
 is implemented in Power Automate. It writes bookings directly to
 Dataverse and uses the Source Event Key alternate key for uniqueness.
 
-The broader architecture remains a proposal.
+In version `0.1.0.5`, the [operator application](07-operator-application.md)
+reads and updates Dataverse records directly. Operators compare the
+original request with structured fields and manually select a customer.
+This lets them save incomplete bookings for later validation while
+preserving the intake context in the review form.
+
+Batch B reused the existing schema and Dataverse connection reference.
+It added no connectors or validation workflows. The two unused
+Office 365 Outlook connection references were removed. Email intake
+remains deferred.
 
 Technology choices and component boundaries may evolve
 based on implementation findings, licensing constraints,

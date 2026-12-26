@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>0</isdefault>
+    <savedqueryid>{bd72b35e-1501-f211-a2d0-6045bd9c033b}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="nfi_bookingreference" select="1" icon="1" preview="1">
+        <row name="result" id="nfi_bookingid">
+          <cell name="nfi_bookingreference" width="200" />
+          <cell name="nfi_bookingstatus" width="126" />
+          <cell name="nfi_customer" width="100" />
+          <cell name="nfi_origincity" width="105" />
+          <cell name="nfi_destinationcity" width="133" />
+          <cell name="nfi_requestedpalletcount" width="172" />
+          <cell name="nfi_requestedweightkg" width="166" />
+          <cell name="nfi_receivedat" width="110" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" output-format="xml-platform" mapping="logical" distinct="true">
+        <entity name="nfi_booking">
+          <attribute name="nfi_bookingreference" />
+          <attribute name="nfi_bookingid" />
+          <attribute name="nfi_bookingstatus" />
+          <attribute name="nfi_customer" />
+          <attribute name="nfi_origincity" />
+          <attribute name="nfi_destinationcity" />
+          <attribute name="nfi_requestedpalletcount" />
+          <attribute name="nfi_requestedweightkg" />
+          <attribute name="nfi_receivedat" />
+          <order attribute="nfi_receivedat" descending="true" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>0.1.0.4</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="NFI – All Active Bookings" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="Displays all active freight booking records." languagecode="1033" />
+    </Descriptions>
+  </savedquery>
+</savedqueries>

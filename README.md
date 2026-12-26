@@ -26,13 +26,22 @@ Improve operational efficiency, data quality, cross-border shipment readiness, a
 
 ## Project status
 
-Under development.
+The current solution version is `0.1.0.5` (Batch B).
 
-Batch A is complete in solution version `0.1.0.4`.
-The manual booking intake flow validates requests, checks for
-duplicates, and creates booking records in Dataverse.
+Batch A introduced manual booking intake in version `0.1.0.4`.
+The flow checks inputs, prevents duplicate bookings, and creates
+Dataverse records.
 See [Power Automate workflows](docs/06-power-automate-workflows.md)
 for the field mappings, functional test results, and limitations.
+
+Batch B adds **Nordic Freight Operations**, a model-driven Power Apps
+application. Operators can review incoming requests, link customers,
+and save route, cargo, and pickup details for later validation.
+See the [operator application](docs/07-operator-application.md)
+for the workspace, synthetic fixtures, and test results.
+
+Deterministic booking validation, shipment creation, AI extraction,
+agent capabilities, and email integration remain planned.
 
 ## Data and Integration
 
